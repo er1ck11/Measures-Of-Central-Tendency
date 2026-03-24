@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MeasuresOfCentralTendency/MeasuresOfCentralTendency.vcxproj" Id="e61e4bcc-08ba-4303-b23e-c470a6d97ad7" />
+</Solution>
